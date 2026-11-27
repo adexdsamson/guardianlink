@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.gradle/
+local.properties
+*.keystore
+.env
+.env.*
+google-services.json
+.firebase/
+.DS_Store
+.planning/local/
